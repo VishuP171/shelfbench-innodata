@@ -1,0 +1,513 @@
+{
+ "scene_id": "e009",
+ "seed": 7,
+ "difficulty": "easy",
+ "rows": 3,
+ "slots_per_row": 7,
+ "config": {
+  "rows": [
+   3,
+   3
+  ],
+  "slots": 7,
+  "blocks_per_row": [
+   2,
+   3
+  ],
+  "n_oos": [
+   1,
+   1
+  ],
+  "n_low": [
+   1,
+   1
+  ],
+  "n_mis": [
+   1,
+   1
+  ],
+  "n_price": [
+   1,
+   1
+  ],
+  "lookalikes": false,
+  "occluders": [
+   0,
+   0
+  ],
+  "glare": [
+   0,
+   0
+  ],
+  "persp": 0.0,
+  "rotate": 0.0,
+  "blur": 0.0,
+  "jpeg": 92,
+  "noise": 2.0,
+  "light": 0.0
+ },
+ "skus": [
+  "SUR-LEM-1KG",
+  "NIL-GUA-1L",
+  "KAV-CHO-150",
+  "KAV-GLU-200",
+  "PAV-CUP-70",
+  "TAR-ROS-100"
+ ],
+ "planogram": [
+  [
+   "SUR-LEM-1KG",
+   "SUR-LEM-1KG",
+   "SUR-LEM-1KG",
+   "SUR-LEM-1KG",
+   "NIL-GUA-1L",
+   "NIL-GUA-1L",
+   "NIL-GUA-1L"
+  ],
+  [
+   "KAV-CHO-150",
+   "KAV-CHO-150",
+   "KAV-CHO-150",
+   "KAV-CHO-150",
+   "KAV-GLU-200",
+   "KAV-GLU-200",
+   "KAV-GLU-200"
+  ],
+  [
+   "PAV-CUP-70",
+   "PAV-CUP-70",
+   "PAV-CUP-70",
+   "PAV-CUP-70",
+   "TAR-ROS-100",
+   "TAR-ROS-100",
+   "TAR-ROS-100"
+  ]
+ ],
+ "blocks": [
+  {
+   "sku_id": "SUR-LEM-1KG",
+   "row": 0,
+   "start": 0,
+   "end": 3,
+   "facings": 4
+  },
+  {
+   "sku_id": "NIL-GUA-1L",
+   "row": 0,
+   "start": 4,
+   "end": 6,
+   "facings": 3
+  },
+  {
+   "sku_id": "KAV-CHO-150",
+   "row": 1,
+   "start": 0,
+   "end": 3,
+   "facings": 4
+  },
+  {
+   "sku_id": "KAV-GLU-200",
+   "row": 1,
+   "start": 4,
+   "end": 6,
+   "facings": 3
+  },
+  {
+   "sku_id": "PAV-CUP-70",
+   "row": 2,
+   "start": 0,
+   "end": 3,
+   "facings": 4
+  },
+  {
+   "sku_id": "TAR-ROS-100",
+   "row": 2,
+   "start": 4,
+   "end": 6,
+   "facings": 3
+  }
+ ],
+ "actual": [
+  [
+   "SUR-LEM-1KG",
+   "SUR-LEM-1KG",
+   "SUR-LEM-1KG",
+   "SUR-LEM-1KG",
+   "NIL-GUA-1L",
+   "NIL-GUA-1L",
+   "NIL-GUA-1L"
+  ],
+  [
+   "KAV-CHO-150",
+   "KAV-CHO-150",
+   "KAV-CHO-150",
+   "KAV-CHO-150",
+   "KAV-GLU-200",
+   "KAV-GLU-200",
+   "KAV-GLU-200"
+  ],
+  [
+   "PAV-CUP-70",
+   null,
+   null,
+   null,
+   null,
+   "SUR-LEM-1KG",
+   null
+  ]
+ ],
+ "oos": [
+  "TAR-ROS-100"
+ ],
+ "low_stock": [
+  "PAV-CUP-70"
+ ],
+ "misplaced": [
+  {
+   "sku_id": "SUR-LEM-1KG",
+   "row": 2,
+   "slot": 5,
+   "replaced": null
+  }
+ ],
+ "tags": [
+  {
+   "sku_id": "SUR-LEM-1KG",
+   "row": 0,
+   "slot": 0,
+   "price_list": 120,
+   "price_shown": 120,
+   "mismatch": false
+  },
+  {
+   "sku_id": "NIL-GUA-1L",
+   "row": 0,
+   "slot": 4,
+   "price_list": 95,
+   "price_shown": 95,
+   "mismatch": false
+  },
+  {
+   "sku_id": "KAV-CHO-150",
+   "row": 1,
+   "slot": 0,
+   "price_list": 40,
+   "price_shown": 40,
+   "mismatch": false
+  },
+  {
+   "sku_id": "KAV-GLU-200",
+   "row": 1,
+   "slot": 4,
+   "price_list": 30,
+   "price_shown": 30,
+   "mismatch": false
+  },
+  {
+   "sku_id": "PAV-CUP-70",
+   "row": 2,
+   "slot": 0,
+   "price_list": 50,
+   "price_shown": 50,
+   "mismatch": false
+  },
+  {
+   "sku_id": "TAR-ROS-100",
+   "row": 2,
+   "slot": 4,
+   "price_list": 42,
+   "price_shown": 36,
+   "mismatch": true
+  }
+ ],
+ "render": {
+  "width": 1280,
+  "height": 691,
+  "slot_width": 166.86,
+  "rows_geo": [
+   {
+    "y_top": 46,
+    "y_board": 215,
+    "y_bottom": 251
+   },
+   {
+    "y_top": 251,
+    "y_board": 420,
+    "y_bottom": 456
+   },
+   {
+    "y_top": 456,
+    "y_board": 625,
+    "y_bottom": 661
+   }
+  ],
+  "homography": [
+   [
+    1.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    1.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "instances": [
+   {
+    "mval": 13001,
+    "sku_id": "SUR-LEM-1KG",
+    "row": 0,
+    "slot": 0,
+    "bbox": [
+     70.8,
+     80.5,
+     210.9,
+     215
+    ],
+    "visible_frac": 1.0
+   },
+   {
+    "mval": 13002,
+    "sku_id": "SUR-LEM-1KG",
+    "row": 0,
+    "slot": 1,
+    "bbox": [
+     235.5,
+     77.9,
+     375.6,
+     215
+    ],
+    "visible_frac": 1.0
+   },
+   {
+    "mval": 13003,
+    "sku_id": "SUR-LEM-1KG",
+    "row": 0,
+    "slot": 2,
+    "bbox": [
+     403.1,
+     79.8,
+     543.3,
+     215
+    ],
+    "visible_frac": 1.0
+   },
+   {
+    "mval": 13004,
+    "sku_id": "SUR-LEM-1KG",
+    "row": 0,
+    "slot": 3,
+    "bbox": [
+     569.2,
+     76.0,
+     709.3,
+     215
+    ],
+    "visible_frac": 1.0
+   },
+   {
+    "mval": 2001,
+    "sku_id": "NIL-GUA-1L",
+    "row": 0,
+    "slot": 4,
+    "bbox": [
+     750.3,
+     83.8,
+     860.4,
+     215
+    ],
+    "visible_frac": 1.0
+   },
+   {
+    "mval": 2002,
+    "sku_id": "NIL-GUA-1L",
+    "row": 0,
+    "slot": 5,
+    "bbox": [
+     919.8,
+     83.6,
+     1029.9,
+     215
+    ],
+    "visible_frac": 1.0
+   },
+   {
+    "mval": 2003,
+    "sku_id": "NIL-GUA-1L",
+    "row": 0,
+    "slot": 6,
+    "bbox": [
+     1086.6,
+     77.8,
+     1196.7,
+     215
+    ],
+    "visible_frac": 1.0
+   },
+   {
+    "mval": 5001,
+    "sku_id": "KAV-CHO-150",
+    "row": 1,
+    "slot": 0,
+    "bbox": [
+     67.0,
+     329.3,
+     207.2,
+     420
+    ],
+    "visible_frac": 1.0
+   },
+   {
+    "mval": 5002,
+    "sku_id": "KAV-CHO-150",
+    "row": 1,
+    "slot": 1,
+    "bbox": [
+     235.8,
+     329.9,
+     375.9,
+     420
+    ],
+    "visible_frac": 1.0
+   },
+   {
+    "mval": 5003,
+    "sku_id": "KAV-CHO-150",
+    "row": 1,
+    "slot": 2,
+    "bbox": [
+     403.6,
+     328.6,
+     543.8,
+     420
+    ],
+    "visible_frac": 1.0
+   },
+   {
+    "mval": 5004,
+    "sku_id": "KAV-CHO-150",
+    "row": 1,
+    "slot": 3,
+    "bbox": [
+     571.8,
+     329.7,
+     712.0,
+     420
+    ],
+    "visible_frac": 1.0
+   },
+   {
+    "mval": 4001,
+    "sku_id": "KAV-GLU-200",
+    "row": 1,
+    "slot": 4,
+    "bbox": [
+     734.6,
+     322.5,
+     874.8,
+     420
+    ],
+    "visible_frac": 1.0
+   },
+   {
+    "mval": 4002,
+    "sku_id": "KAV-GLU-200",
+    "row": 1,
+    "slot": 5,
+    "bbox": [
+     904.2,
+     325.1,
+     1044.4,
+     420
+    ],
+    "visible_frac": 1.0
+   },
+   {
+    "mval": 4003,
+    "sku_id": "KAV-GLU-200",
+    "row": 1,
+    "slot": 6,
+    "bbox": [
+     1070.0,
+     326.5,
+     1210.2,
+     420
+    ],
+    "visible_frac": 1.0
+   },
+   {
+    "mval": 18001,
+    "sku_id": "PAV-CUP-70",
+    "row": 2,
+    "slot": 0,
+    "bbox": [
+     83.4,
+     537.7,
+     200.2,
+     625
+    ],
+    "visible_frac": 1.0
+   },
+   {
+    "mval": 13005,
+    "sku_id": "SUR-LEM-1KG",
+    "row": 2,
+    "slot": 5,
+    "bbox": [
+     901.4,
+     487.2,
+     1041.6,
+     625
+    ],
+    "visible_frac": 1.0
+   }
+  ],
+  "occluders": [],
+  "glare": [],
+  "tag_boxes": [
+   [
+    58.0,
+    218,
+    221.5,
+    248
+   ],
+   [
+    725.4,
+    218,
+    888.9,
+    248
+   ],
+   [
+    58.0,
+    423,
+    221.5,
+    453
+   ],
+   [
+    725.4,
+    423,
+    888.9,
+    453
+   ],
+   [
+    58.0,
+    628,
+    221.5,
+    658
+   ],
+   [
+    725.4,
+    628,
+    888.9,
+    658
+   ]
+  ],
+  "dropped_by_fault": null
+ }
+}

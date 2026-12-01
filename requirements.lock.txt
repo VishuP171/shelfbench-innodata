@@ -1,0 +1,7 @@
+# Exact versions used to produce sample_output/ (verified in a clean environment).
+numpy==2.5.5
+pillow==13.0.0
+opencv-python-headless==5.1.0.95
+matplotlib==3.11.2
+pytesseract==0.3.13
+pytest==9.2.0

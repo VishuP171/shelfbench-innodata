@@ -1,0 +1,1101 @@
+{
+ "scene_id": "h001",
+ "seed": 7,
+ "difficulty": "hard",
+ "rows": 4,
+ "slots_per_row": 11,
+ "config": {
+  "rows": [
+   4,
+   4
+  ],
+  "slots": 11,
+  "blocks_per_row": [
+   3,
+   4
+  ],
+  "n_oos": [
+   2,
+   2
+  ],
+  "n_low": [
+   2,
+   2
+  ],
+  "n_mis": [
+   2,
+   2
+  ],
+  "n_price": [
+   2,
+   2
+  ],
+  "lookalikes": true,
+  "occluders": [
+   2,
+   2
+  ],
+  "glare": [
+   1,
+   2
+  ],
+  "persp": 0.07,
+  "rotate": 3.0,
+  "blur": 1.2,
+  "jpeg": 55,
+  "noise": 7.0,
+  "light": 0.4
+ },
+ "skus": [
+  "SUR-LEM-1KG",
+  "SUR-ULT-1KG",
+  "NIL-GUA-1L",
+  "NIL-MAN-1L",
+  "NIL-MAN-500",
+  "MEE-GRN-100",
+  "MEE-MAS-250",
+  "MEE-PRE-250",
+  "KAV-CHO-150",
+  "KAV-GLU-200",
+  "KAV-GLU-400",
+  "PAV-ATT-75",
+  "PAV-CUP-70",
+  "PAV-MAS-70",
+  "TAR-NEE-100",
+  "TAR-SAN-100"
+ ],
+ "planogram": [
+  [
+   "SUR-LEM-1KG",
+   "SUR-LEM-1KG",
+   "SUR-LEM-1KG",
+   "SUR-ULT-1KG",
+   "SUR-ULT-1KG",
+   "SUR-ULT-1KG",
+   "NIL-GUA-1L",
+   "NIL-GUA-1L",
+   "NIL-GUA-1L",
+   "NIL-MAN-1L",
+   "NIL-MAN-1L"
+  ],
+  [
+   "NIL-MAN-500",
+   "NIL-MAN-500",
+   "NIL-MAN-500",
+   "MEE-GRN-100",
+   "MEE-GRN-100",
+   "MEE-MAS-250",
+   "MEE-MAS-250",
+   "MEE-MAS-250",
+   "MEE-MAS-250",
+   "MEE-PRE-250",
+   "MEE-PRE-250"
+  ],
+  [
+   "KAV-CHO-150",
+   "KAV-CHO-150",
+   "KAV-GLU-200",
+   "KAV-GLU-200",
+   "KAV-GLU-200",
+   "KAV-GLU-200",
+   "KAV-GLU-400",
+   "KAV-GLU-400",
+   "PAV-ATT-75",
+   "PAV-ATT-75",
+   "PAV-ATT-75"
+  ],
+  [
+   "PAV-CUP-70",
+   "PAV-CUP-70",
+   "PAV-MAS-70",
+   "PAV-MAS-70",
+   "TAR-NEE-100",
+   "TAR-NEE-100",
+   "TAR-NEE-100",
+   "TAR-NEE-100",
+   "TAR-SAN-100",
+   "TAR-SAN-100",
+   "TAR-SAN-100"
+  ]
+ ],
+ "blocks": [
+  {
+   "sku_id": "SUR-LEM-1KG",
+   "row": 0,
+   "start": 0,
+   "end": 2,
+   "facings": 3
+  },
+  {
+   "sku_id": "SUR-ULT-1KG",
+   "row": 0,
+   "start": 3,
+   "end": 5,
+   "facings": 3
+  },
+  {
+   "sku_id": "NIL-GUA-1L",
+   "row": 0,
+   "start": 6,
+   "end": 8,
+   "facings": 3
+  },
+  {
+   "sku_id": "NIL-MAN-1L",
+   "row": 0,
+   "start": 9,
+   "end": 10,
+   "facings": 2
+  },
+  {
+   "sku_id": "NIL-MAN-500",
+   "row": 1,
+   "start": 0,
+   "end": 2,
+   "facings": 3
+  },
+  {
+   "sku_id": "MEE-GRN-100",
+   "row": 1,
+   "start": 3,
+   "end": 4,
+   "facings": 2
+  },
+  {
+   "sku_id": "MEE-MAS-250",
+   "row": 1,
+   "start": 5,
+   "end": 8,
+   "facings": 4
+  },
+  {
+   "sku_id": "MEE-PRE-250",
+   "row": 1,
+   "start": 9,
+   "end": 10,
+   "facings": 2
+  },
+  {
+   "sku_id": "KAV-CHO-150",
+   "row": 2,
+   "start": 0,
+   "end": 1,
+   "facings": 2
+  },
+  {
+   "sku_id": "KAV-GLU-200",
+   "row": 2,
+   "start": 2,
+   "end": 5,
+   "facings": 4
+  },
+  {
+   "sku_id": "KAV-GLU-400",
+   "row": 2,
+   "start": 6,
+   "end": 7,
+   "facings": 2
+  },
+  {
+   "sku_id": "PAV-ATT-75",
+   "row": 2,
+   "start": 8,
+   "end": 10,
+   "facings": 3
+  },
+  {
+   "sku_id": "PAV-CUP-70",
+   "row": 3,
+   "start": 0,
+   "end": 1,
+   "facings": 2
+  },
+  {
+   "sku_id": "PAV-MAS-70",
+   "row": 3,
+   "start": 2,
+   "end": 3,
+   "facings": 2
+  },
+  {
+   "sku_id": "TAR-NEE-100",
+   "row": 3,
+   "start": 4,
+   "end": 7,
+   "facings": 4
+  },
+  {
+   "sku_id": "TAR-SAN-100",
+   "row": 3,
+   "start": 8,
+   "end": 10,
+   "facings": 3
+  }
+ ],
+ "actual": [
+  [
+   "SUR-LEM-1KG",
+   "SUR-LEM-1KG",
+   "SUR-LEM-1KG",
+   "SUR-ULT-1KG",
+   null,
+   "TAR-NEE-100",
+   "NIL-GUA-1L",
+   "NIL-GUA-1L",
+   "NIL-GUA-1L",
+   "PAV-MAS-70",
+   null
+  ],
+  [
+   "NIL-MAN-500",
+   "NIL-MAN-500",
+   "NIL-MAN-500",
+   "MEE-GRN-100",
+   "MEE-GRN-100",
+   "MEE-MAS-250",
+   "MEE-MAS-250",
+   "MEE-MAS-250",
+   "MEE-MAS-250",
+   "MEE-PRE-250",
+   "MEE-PRE-250"
+  ],
+  [
+   "KAV-CHO-150",
+   "KAV-CHO-150",
+   "KAV-GLU-200",
+   "KAV-GLU-200",
+   "KAV-GLU-200",
+   null,
+   "KAV-GLU-400",
+   "KAV-GLU-400",
+   "PAV-ATT-75",
+   "PAV-ATT-75",
+   "PAV-ATT-75"
+  ],
+  [
+   "PAV-CUP-70",
+   "PAV-CUP-70",
+   "PAV-MAS-70",
+   "PAV-MAS-70",
+   "TAR-NEE-100",
+   "TAR-NEE-100",
+   "TAR-NEE-100",
+   "TAR-NEE-100",
+   null,
+   null,
+   null
+  ]
+ ],
+ "oos": [
+  "NIL-MAN-1L",
+  "TAR-SAN-100"
+ ],
+ "low_stock": [
+  "KAV-GLU-200",
+  "SUR-ULT-1KG"
+ ],
+ "misplaced": [
+  {
+   "sku_id": "PAV-MAS-70",
+   "row": 0,
+   "slot": 9,
+   "replaced": null
+  },
+  {
+   "sku_id": "TAR-NEE-100",
+   "row": 0,
+   "slot": 5,
+   "replaced": null
+  }
+ ],
+ "tags": [
+  {
+   "sku_id": "SUR-LEM-1KG",
+   "row": 0,
+   "slot": 0,
+   "price_list": 120,
+   "price_shown": 120,
+   "mismatch": false
+  },
+  {
+   "sku_id": "SUR-ULT-1KG",
+   "row": 0,
+   "slot": 3,
+   "price_list": 135,
+   "price_shown": 135,
+   "mismatch": false
+  },
+  {
+   "sku_id": "NIL-GUA-1L",
+   "row": 0,
+   "slot": 6,
+   "price_list": 95,
+   "price_shown": 95,
+   "mismatch": false
+  },
+  {
+   "sku_id": "NIL-MAN-1L",
+   "row": 0,
+   "slot": 9,
+   "price_list": 99,
+   "price_shown": 124,
+   "mismatch": true
+  },
+  {
+   "sku_id": "NIL-MAN-500",
+   "row": 1,
+   "slot": 0,
+   "price_list": 55,
+   "price_shown": 44,
+   "mismatch": true
+  },
+  {
+   "sku_id": "MEE-GRN-100",
+   "row": 1,
+   "slot": 3,
+   "price_list": 160,
+   "price_shown": 160,
+   "mismatch": false
+  },
+  {
+   "sku_id": "MEE-MAS-250",
+   "row": 1,
+   "slot": 5,
+   "price_list": 150,
+   "price_shown": 150,
+   "mismatch": false
+  },
+  {
+   "sku_id": "MEE-PRE-250",
+   "row": 1,
+   "slot": 9,
+   "price_list": 145,
+   "price_shown": 145,
+   "mismatch": false
+  },
+  {
+   "sku_id": "KAV-CHO-150",
+   "row": 2,
+   "slot": 0,
+   "price_list": 40,
+   "price_shown": 40,
+   "mismatch": false
+  },
+  {
+   "sku_id": "KAV-GLU-200",
+   "row": 2,
+   "slot": 2,
+   "price_list": 30,
+   "price_shown": 30,
+   "mismatch": false
+  },
+  {
+   "sku_id": "KAV-GLU-400",
+   "row": 2,
+   "slot": 6,
+   "price_list": 55,
+   "price_shown": 55,
+   "mismatch": false
+  },
+  {
+   "sku_id": "PAV-ATT-75",
+   "row": 2,
+   "slot": 8,
+   "price_list": 20,
+   "price_shown": 20,
+   "mismatch": false
+  },
+  {
+   "sku_id": "PAV-CUP-70",
+   "row": 3,
+   "slot": 0,
+   "price_list": 50,
+   "price_shown": 50,
+   "mismatch": false
+  },
+  {
+   "sku_id": "PAV-MAS-70",
+   "row": 3,
+   "slot": 2,
+   "price_list": 14,
+   "price_shown": 14,
+   "mismatch": false
+  },
+  {
+   "sku_id": "TAR-NEE-100",
+   "row": 3,
+   "slot": 4,
+   "price_list": 38,
+   "price_shown": 38,
+   "mismatch": false
+  },
+  {
+   "sku_id": "TAR-SAN-100",
+   "row": 3,
+   "slot": 8,
+   "price_list": 45,
+   "price_shown": 45,
+   "mismatch": false
+  }
+ ],
+ "render": {
+  "width": 1280,
+  "height": 896,
+  "slot_width": 106.18,
+  "rows_geo": [
+   {
+    "y_top": 46,
+    "y_board": 215,
+    "y_bottom": 251
+   },
+   {
+    "y_top": 251,
+    "y_board": 420,
+    "y_bottom": 456
+   },
+   {
+    "y_top": 456,
+    "y_board": 625,
+    "y_bottom": 661
+   },
+   {
+    "y_top": 661,
+    "y_board": 830,
+    "y_bottom": 866
+   }
+  ],
+  "homography": [
+   [
+    0.8456430440661076,
+    -0.0015070328476553096,
+    63.399646279436965
+   ],
+   [
+    -0.037036122323065544,
+    0.9082749817956406,
+    33.53972244903137
+   ],
+   [
+    -3.788197164876918e-05,
+    -2.900158666431951e-05,
+    1.0
+   ]
+  ],
+  "instances": [
+   {
+    "mval": 13001,
+    "sku_id": "SUR-LEM-1KG",
+    "row": 0,
+    "slot": 0,
+    "bbox": [
+     66.3,
+     74.8,
+     155.5,
+     215
+    ],
+    "visible_frac": 1.0
+   },
+   {
+    "mval": 13002,
+    "sku_id": "SUR-LEM-1KG",
+    "row": 0,
+    "slot": 1,
+    "bbox": [
+     169.9,
+     77.8,
+     259.0,
+     215
+    ],
+    "visible_frac": 1.0
+   },
+   {
+    "mval": 13003,
+    "sku_id": "SUR-LEM-1KG",
+    "row": 0,
+    "slot": 2,
+    "bbox": [
+     276.9,
+     77.5,
+     366.0,
+     215
+    ],
+    "visible_frac": 1.0
+   },
+   {
+    "mval": 14001,
+    "sku_id": "SUR-ULT-1KG",
+    "row": 0,
+    "slot": 3,
+    "bbox": [
+     381.9,
+     77.1,
+     471.1,
+     215
+    ],
+    "visible_frac": 1.0
+   },
+   {
+    "mval": 7001,
+    "sku_id": "TAR-NEE-100",
+    "row": 0,
+    "slot": 5,
+    "bbox": [
+     593.3,
+     154.6,
+     682.5,
+     215
+    ],
+    "visible_frac": 1.0
+   },
+   {
+    "mval": 2001,
+    "sku_id": "NIL-GUA-1L",
+    "row": 0,
+    "slot": 6,
+    "bbox": [
+     709.4,
+     81.2,
+     779.4,
+     215
+    ],
+    "visible_frac": 1.0
+   },
+   {
+    "mval": 2002,
+    "sku_id": "NIL-GUA-1L",
+    "row": 0,
+    "slot": 7,
+    "bbox": [
+     816.8,
+     82.4,
+     886.9,
+     215
+    ],
+    "visible_frac": 1.0
+   },
+   {
+    "mval": 2003,
+    "sku_id": "NIL-GUA-1L",
+    "row": 0,
+    "slot": 8,
+    "bbox": [
+     921.4,
+     79.7,
+     991.4,
+     215
+    ],
+    "visible_frac": 1.0
+   },
+   {
+    "mval": 16001,
+    "sku_id": "PAV-MAS-70",
+    "row": 0,
+    "slot": 9,
+    "bbox": [
+     1020.3,
+     136.9,
+     1111.7,
+     215
+    ],
+    "visible_frac": 1.0
+   },
+   {
+    "mval": 3001,
+    "sku_id": "NIL-MAN-500",
+    "row": 1,
+    "slot": 0,
+    "bbox": [
+     73.3,
+     316.5,
+     143.4,
+     420
+    ],
+    "visible_frac": 1.0
+   },
+   {
+    "mval": 3002,
+    "sku_id": "NIL-MAN-500",
+    "row": 1,
+    "slot": 1,
+    "bbox": [
+     179.8,
+     316.2,
+     249.9,
+     420
+    ],
+    "visible_frac": 1.0
+   },
+   {
+    "mval": 3003,
+    "sku_id": "NIL-MAN-500",
+    "row": 1,
+    "slot": 2,
+    "bbox": [
+     285.2,
+     318.7,
+     355.3,
+     420
+    ],
+    "visible_frac": 0.988
+   },
+   {
+    "mval": 11001,
+    "sku_id": "MEE-GRN-100",
+    "row": 1,
+    "slot": 3,
+    "bbox": [
+     381.5,
+     328.3,
+     472.8,
+     420
+    ],
+    "visible_frac": 0.886
+   },
+   {
+    "mval": 11002,
+    "sku_id": "MEE-GRN-100",
+    "row": 1,
+    "slot": 4,
+    "bbox": [
+     485.8,
+     325.6,
+     577.1,
+     420
+    ],
+    "visible_frac": 1.0
+   },
+   {
+    "mval": 12001,
+    "sku_id": "MEE-MAS-250",
+    "row": 1,
+    "slot": 5,
+    "bbox": [
+     596.3,
+     312.9,
+     687.6,
+     420
+    ],
+    "visible_frac": 1.0
+   },
+   {
+    "mval": 12002,
+    "sku_id": "MEE-MAS-250",
+    "row": 1,
+    "slot": 6,
+    "bbox": [
+     703.0,
+     310.8,
+     794.3,
+     420
+    ],
+    "visible_frac": 1.0
+   },
+   {
+    "mval": 12003,
+    "sku_id": "MEE-MAS-250",
+    "row": 1,
+    "slot": 7,
+    "bbox": [
+     804.8,
+     314.3,
+     896.2,
+     420
+    ],
+    "visible_frac": 1.0
+   },
+   {
+    "mval": 12004,
+    "sku_id": "MEE-MAS-250",
+    "row": 1,
+    "slot": 8,
+    "bbox": [
+     913.5,
+     309.1,
+     1004.8,
+     420
+    ],
+    "visible_frac": 1.0
+   },
+   {
+    "mval": 10001,
+    "sku_id": "MEE-PRE-250",
+    "row": 1,
+    "slot": 9,
+    "bbox": [
+     1018.5,
+     311.5,
+     1109.8,
+     420
+    ],
+    "visible_frac": 1.0
+   },
+   {
+    "mval": 10002,
+    "sku_id": "MEE-PRE-250",
+    "row": 1,
+    "slot": 10,
+    "bbox": [
+     1124.9,
+     314.1,
+     1216.2,
+     420
+    ],
+    "visible_frac": 1.0
+   },
+   {
+    "mval": 5001,
+    "sku_id": "KAV-CHO-150",
+    "row": 2,
+    "slot": 0,
+    "bbox": [
+     66.7,
+     537.6,
+     155.9,
+     625
+    ],
+    "visible_frac": 1.0
+   },
+   {
+    "mval": 5002,
+    "sku_id": "KAV-CHO-150",
+    "row": 2,
+    "slot": 1,
+    "bbox": [
+     169.1,
+     534.1,
+     258.3,
+     625
+    ],
+    "visible_frac": 1.0
+   },
+   {
+    "mval": 4001,
+    "sku_id": "KAV-GLU-200",
+    "row": 2,
+    "slot": 2,
+    "bbox": [
+     277.6,
+     530.1,
+     366.8,
+     625
+    ],
+    "visible_frac": 1.0
+   },
+   {
+    "mval": 4002,
+    "sku_id": "KAV-GLU-200",
+    "row": 2,
+    "slot": 3,
+    "bbox": [
+     381.8,
+     526.2,
+     471.0,
+     625
+    ],
+    "visible_frac": 1.0
+   },
+   {
+    "mval": 4003,
+    "sku_id": "KAV-GLU-200",
+    "row": 2,
+    "slot": 4,
+    "bbox": [
+     488.2,
+     526.8,
+     577.4,
+     625
+    ],
+    "visible_frac": 1.0
+   },
+   {
+    "mval": 6001,
+    "sku_id": "KAV-GLU-400",
+    "row": 2,
+    "slot": 6,
+    "bbox": [
+     700.8,
+     498.3,
+     790.0,
+     625
+    ],
+    "visible_frac": 1.0
+   },
+   {
+    "mval": 6002,
+    "sku_id": "KAV-GLU-400",
+    "row": 2,
+    "slot": 7,
+    "bbox": [
+     809.4,
+     500.5,
+     898.5,
+     625
+    ],
+    "visible_frac": 1.0
+   },
+   {
+    "mval": 17001,
+    "sku_id": "PAV-ATT-75",
+    "row": 2,
+    "slot": 8,
+    "bbox": [
+     912.1,
+     549.3,
+     1003.4,
+     625
+    ],
+    "visible_frac": 1.0
+   },
+   {
+    "mval": 17002,
+    "sku_id": "PAV-ATT-75",
+    "row": 2,
+    "slot": 9,
+    "bbox": [
+     1016.7,
+     548.6,
+     1108.0,
+     625
+    ],
+    "visible_frac": 1.0
+   },
+   {
+    "mval": 17003,
+    "sku_id": "PAV-ATT-75",
+    "row": 2,
+    "slot": 10,
+    "bbox": [
+     1126.4,
+     546.2,
+     1217.7,
+     625
+    ],
+    "visible_frac": 1.0
+   },
+   {
+    "mval": 18001,
+    "sku_id": "PAV-CUP-70",
+    "row": 3,
+    "slot": 0,
+    "bbox": [
+     71.2,
+     745.1,
+     145.6,
+     830
+    ],
+    "visible_frac": 1.0
+   },
+   {
+    "mval": 18002,
+    "sku_id": "PAV-CUP-70",
+    "row": 3,
+    "slot": 1,
+    "bbox": [
+     176.8,
+     743.5,
+     251.1,
+     830
+    ],
+    "visible_frac": 1.0
+   },
+   {
+    "mval": 16002,
+    "sku_id": "PAV-MAS-70",
+    "row": 3,
+    "slot": 2,
+    "bbox": [
+     276.2,
+     750.9,
+     367.5,
+     830
+    ],
+    "visible_frac": 1.0
+   },
+   {
+    "mval": 16003,
+    "sku_id": "PAV-MAS-70",
+    "row": 3,
+    "slot": 3,
+    "bbox": [
+     381.7,
+     753.9,
+     473.0,
+     830
+    ],
+    "visible_frac": 1.0
+   },
+   {
+    "mval": 7002,
+    "sku_id": "TAR-NEE-100",
+    "row": 3,
+    "slot": 4,
+    "bbox": [
+     490.4,
+     769.5,
+     579.6,
+     830
+    ],
+    "visible_frac": 1.0
+   },
+   {
+    "mval": 7003,
+    "sku_id": "TAR-NEE-100",
+    "row": 3,
+    "slot": 5,
+    "bbox": [
+     594.6,
+     768.3,
+     683.8,
+     830
+    ],
+    "visible_frac": 1.0
+   },
+   {
+    "mval": 7004,
+    "sku_id": "TAR-NEE-100",
+    "row": 3,
+    "slot": 6,
+    "bbox": [
+     701.9,
+     768.8,
+     791.1,
+     830
+    ],
+    "visible_frac": 1.0
+   },
+   {
+    "mval": 7005,
+    "sku_id": "TAR-NEE-100",
+    "row": 3,
+    "slot": 7,
+    "bbox": [
+     807.9,
+     767.2,
+     897.1,
+     830
+    ],
+    "visible_frac": 1.0
+   }
+  ],
+  "occluders": [
+   [
+    174.5,
+    460.1,
+    244.3,
+    526.9
+   ],
+   [
+    346.9,
+    297.7,
+    430.2,
+    350.5
+   ]
+  ],
+  "glare": [
+   [
+    568.1,
+    318.1,
+    69.7
+   ]
+  ],
+  "tag_boxes": [
+   [
+    58.0,
+    218,
+    162.1,
+    248
+   ],
+   [
+    376.5,
+    218,
+    480.6,
+    248
+   ],
+   [
+    695.1,
+    218,
+    799.1,
+    248
+   ],
+   [
+    1013.6,
+    218,
+    1117.7,
+    248
+   ],
+   [
+    58.0,
+    423,
+    162.1,
+    453
+   ],
+   [
+    376.5,
+    423,
+    480.6,
+    453
+   ],
+   [
+    588.9,
+    423,
+    693.0,
+    453
+   ],
+   [
+    1013.6,
+    423,
+    1117.7,
+    453
+   ],
+   [
+    58.0,
+    628,
+    162.1,
+    658
+   ],
+   [
+    270.4,
+    628,
+    374.4,
+    658
+   ],
+   [
+    695.1,
+    628,
+    799.1,
+    658
+   ],
+   [
+    907.5,
+    628,
+    1011.5,
+    658
+   ],
+   [
+    58.0,
+    833,
+    162.1,
+    863
+   ],
+   [
+    270.4,
+    833,
+    374.4,
+    863
+   ],
+   [
+    482.7,
+    833,
+    586.8,
+    863
+   ],
+   [
+    907.5,
+    833,
+    1011.5,
+    863
+   ]
+  ],
+  "dropped_by_fault": null
+ }
+}

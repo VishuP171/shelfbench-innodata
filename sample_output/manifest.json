@@ -1,0 +1,176 @@
+{
+ "generator": "shelfbench",
+ "version": "1.0.0",
+ "seed": 7,
+ "scenes_per_level": 10,
+ "levels": [
+  "easy",
+  "medium",
+  "hard"
+ ],
+ "n_scenes": 30,
+ "n_tasks": 180,
+ "faults": [],
+ "difficulty_config": {
+  "easy": {
+   "rows": [
+    3,
+    3
+   ],
+   "slots": 7,
+   "blocks_per_row": [
+    2,
+    3
+   ],
+   "n_oos": [
+    1,
+    1
+   ],
+   "n_low": [
+    1,
+    1
+   ],
+   "n_mis": [
+    1,
+    1
+   ],
+   "n_price": [
+    1,
+    1
+   ],
+   "lookalikes": false,
+   "occluders": [
+    0,
+    0
+   ],
+   "glare": [
+    0,
+    0
+   ],
+   "persp": 0.0,
+   "rotate": 0.0,
+   "blur": 0.0,
+   "jpeg": 92,
+   "noise": 2.0,
+   "light": 0.0
+  },
+  "medium": {
+   "rows": [
+    4,
+    4
+   ],
+   "slots": 9,
+   "blocks_per_row": [
+    3,
+    3
+   ],
+   "n_oos": [
+    1,
+    2
+   ],
+   "n_low": [
+    1,
+    2
+   ],
+   "n_mis": [
+    1,
+    2
+   ],
+   "n_price": [
+    1,
+    2
+   ],
+   "lookalikes": false,
+   "occluders": [
+    1,
+    1
+   ],
+   "glare": [
+    1,
+    1
+   ],
+   "persp": 0.035,
+   "rotate": 1.5,
+   "blur": 0.7,
+   "jpeg": 75,
+   "noise": 4.0,
+   "light": 0.25
+  },
+  "hard": {
+   "rows": [
+    4,
+    4
+   ],
+   "slots": 11,
+   "blocks_per_row": [
+    3,
+    4
+   ],
+   "n_oos": [
+    2,
+    2
+   ],
+   "n_low": [
+    2,
+    2
+   ],
+   "n_mis": [
+    2,
+    2
+   ],
+   "n_price": [
+    2,
+    2
+   ],
+   "lookalikes": true,
+   "occluders": [
+    2,
+    2
+   ],
+   "glare": [
+    1,
+    2
+   ],
+   "persp": 0.07,
+   "rotate": 3.0,
+   "blur": 1.2,
+   "jpeg": 55,
+   "noise": 7.0,
+   "light": 0.4
+  }
+ },
+ "image_sha256": {
+  "e000": "0368812d9dcaf937f55ca2a089340eefd35b865e8ee2c06b90a41616f7b2adc4",
+  "e001": "0de4d2f821d744b5c3843135f8d93374647a9db46dcf9d01ca6d62e0fc7fe7f3",
+  "e002": "72ccdfccfc6e8476031077d2e84b460e0e28bb8ee19fae8aea08984381dbf373",
+  "e003": "4df64793213e5cb3d1264b37a1d28572825fd89b2f0de3c77ed0122532aa3a39",
+  "e004": "884dd2e6faeb6e0904b9de787ba3a7446badb1f983fc95fb54f072a112ce8ed0",
+  "e005": "03d22f3bb138c55b7ed09aeff1c7ff997fee19057f4078b6bfead41d6cf767a8",
+  "e006": "0e8742495274a853345be31dbd78c12b6b1e2a714a17e6864c65c6f5aae5f607",
+  "e007": "db341be55359a6c0296984fe791f3df6b85c3902557ecf03fd72bc03156c0510",
+  "e008": "43278ff0d9cc38042dc69b780183a93583206021568bcf7d7b5bf6dabeea38d7",
+  "e009": "a27d4a8d28fc8063f564119b34cd1bcdb4408e2fb26a47791e8363800e5f14a0",
+  "m000": "e90475e5d42e9eb40cdad7d5d5bba1d6b0b92205c963aa5a37c3927b12055ace",
+  "m001": "99256fb2628f018b073a9fb1d74867893d22740ee2bbb098e8469821a1ba7c82",
+  "m002": "a37f6af2fccf2079e35228a93bd7ba1d0e4baec63476e67242fdf3ee4321c9e1",
+  "m003": "67b26fd13e9b6680c03d9aa9fc06f0b7b8c476b681be465daee9809966668a11",
+  "m004": "c803d8180f78629184c986890e8f635024e058ceb59df3811f01c1328a038daa",
+  "m005": "d8e40197e26d5c180c7fe8b9d3ca518bd5755c03674c0f678d49c88ef50ca26b",
+  "m006": "90dcc793ba8439f8d68d92b97788f20f99c1bb72e2ad0388e19cb8144e1b1875",
+  "m007": "aab4af9f007e2d4d9a22372322ad4a9387630d180e8f3cc0df4b9ac62a7edb53",
+  "m008": "3b05db33ea59b51b1a33c590a175545610603819efe94941458dac624ea46ce2",
+  "m009": "5ad4150d1a1eace1b5dd06e46325207e0be7ebbfa8de15505143d99aa4a035c9",
+  "h000": "7cd0b5888491aa0c340268c70e4110bec16eaa66dbcfc481b35e73f91ed27d99",
+  "h001": "58562adcc0a202633cfc14d7e1446ca3d44db0e6b8e337706d9693226c232c77",
+  "h002": "67ba9e5424f309ed75eaf7b73a7105d664ad3d092abd463b03a3e999e4bd3002",
+  "h003": "ccbe86cb695eea89b1baeccdd75c4c92f6bde1db634ba5974f9804a08d16400d",
+  "h004": "9642e22b7c8772bd199481e47de4cff8bd8d2bda3a477769ceff12a324f8abe4",
+  "h005": "61351cc15e9ee520bfbbe16d6ae998a0cb3631eea821a709d94f1ac27725ecdb",
+  "h006": "871b9cc6808abb31708beb5f57b5af6c26b0c789b67ca05f5a17909f4d69392e",
+  "h007": "94022575c1799eb5f84dcdce094d36d7fb8b2987e4cae8cbdc51d36ff080d313",
+  "h008": "5f91f91714c1f7a8af2969f1e7baf40f66ba02cd554c1adb18377f968c003853",
+  "h009": "221d1905c3ae792bf707da48b3b750b6eb6c4d76fa3cb3f2e9ccc7b4e700bc68"
+ },
+ "tasks_sha256": "38eacc813872d0fe9b1e64c7495d186e733f260308de6188f56776b3c9fdff0a",
+ "seconds": 7.38
+}

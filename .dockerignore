@@ -1,0 +1,6 @@
+output
+sample_output
+.git
+__pycache__
+*.pyc
+docs

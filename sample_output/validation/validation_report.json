@@ -1,0 +1,126 @@
+{
+ "dataset": "output",
+ "n_tasks": 180,
+ "n_scenes": 30,
+ "started": "Tue Dec  1 19:52:29 2026",
+ "determinism": {
+  "images_identical": 30,
+  "images_total": 30,
+  "tasks_identical": true
+ },
+ "pixel_audit": {
+  "pixels_match_layout": {
+   "passed": 30,
+   "total": 30
+  },
+  "occlusion_bound": {
+   "passed": 30,
+   "total": 30
+  },
+  "key_facing_count": {
+   "passed": 30,
+   "total": 30
+  },
+  "key_out_of_stock": {
+   "passed": 30,
+   "total": 30
+  },
+  "key_planogram_compliance": {
+   "passed": 30,
+   "total": 30
+  },
+  "key_share_of_shelf": {
+   "passed": 30,
+   "total": 30
+  },
+  "key_locate": {
+   "passed": 30,
+   "total": 30
+  },
+  "key_price_check": {
+   "passed": 30,
+   "total": 30
+  }
+ },
+ "pixel_audit_failures": [],
+ "oracle": {
+  "passed": 180,
+  "total": 180
+ },
+ "nop": {
+  "passed": 180,
+  "total": 180
+ },
+ "answer_mutation": {
+  "mutants": 420,
+  "killed": 420,
+  "survivors": []
+ },
+ "fault_injection": [
+  {
+   "fault": "drop_facing_render",
+   "description": "Renderer silently skips drawing one product facing",
+   "detected": true,
+   "caught_by": [
+    "key_facing_count",
+    "key_locate",
+    "key_planogram_compliance",
+    "key_share_of_shelf",
+    "pixels_match_layout"
+   ]
+  },
+  {
+   "fault": "count_off_by_one",
+   "description": "Answer key for facing_count is off by one",
+   "detected": true,
+   "caught_by": [
+    "key_facing_count"
+   ]
+  },
+  {
+   "fault": "misplace_in_home_row",
+   "description": "Misplaced unit is put back on its own home row (no real violation)",
+   "detected": true,
+   "caught_by": [
+    "key_out_of_stock",
+    "key_planogram_compliance"
+   ]
+  },
+  {
+   "fault": "price_not_applied",
+   "description": "Price-tag error is recorded in the key but not printed on the tag",
+   "detected": true,
+   "caught_by": [
+    "key_price_check"
+   ]
+  },
+  {
+   "fault": "occluder_unbounded",
+   "description": "Occlusion limit disabled: shelf-talker can hide whole products",
+   "detected": true,
+   "caught_by": [
+    "occlusion_bound"
+   ]
+  },
+  {
+   "fault": "scorer_always_one",
+   "description": "Scorer returns 1.0 for any answer",
+   "detected": true,
+   "caught_by": [
+    "nop",
+    "answer_mutation"
+   ]
+  },
+  {
+   "fault": "scorer_ignores_price",
+   "description": "price_check scorer ignores the tag price, only checks product names",
+   "detected": true,
+   "caught_by": [
+    "answer_mutation"
+   ]
+  }
+ ],
+ "parser_selftest": true,
+ "all_passed": true,
+ "seconds": 27.4
+}
