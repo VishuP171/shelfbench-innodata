@@ -14,6 +14,14 @@ right with an independent pixel audit, and scores any VLM on them.
 
 ![Hard scene example](docs/example_hard.jpg)
 
+## Headline result
+
+On 90 tasks, a zero-shot vision-language model (Gemini 3.5 Flash-Lite) and a classical computer-vision baseline
+score similarly overall (70 vs 75), but they **fail in opposite places**. Gemini reads price tags (84 vs 29) and
+locates products (90 vs 67) far better. CV counts units far better (93 vs 67), and Gemini over-counts and often
+misses out-of-stock items. Details: [`docs/TECHNICAL.md`](docs/TECHNICAL.md#8-findings) and
+[`sample_output/report/findings.md`](sample_output/report/findings.md).
+
 ## What the pipeline does
 
 ```
